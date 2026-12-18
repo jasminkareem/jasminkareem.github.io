@@ -17,4 +17,4 @@ Before this, I completed a Master's in Computer Science (with a specialization i
 Additionally, I earned my joint BSc Data Science degree from Eindhoven University of Technology and Tilburg University in 2020, with a thesis project on open source data at the Centraal Bureau voor de Statistiek (CBS) ([link](https://research.tue.nl/nl/studentTheses/check-the-facts/)).
 
 
-Also, right now I am organizing the Dutch-Belgian Workshop on Recommender Systems, which will take place in April 2027! Check out the call for papers [here][https://dbwrs.recommendersystems.nl/]
+Also, right now I am organizing the Dutch-Belgian Workshop on Recommender Systems, which will take place in April 2027! Check out the call for papers [here](https://dbwrs.recommendersystems.nl/)
