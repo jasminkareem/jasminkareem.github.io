@@ -15,3 +15,6 @@ I am currently a 3rd-year PhD student at both the University of Amsterdam ([IRLa
 Before this, I completed a Master's in Computer Science (with a specialization in Data Science) at Leiden University. For my [master's thesis](https://theses.liacs.nl/pdf/2023-2024-KareemJ.pdf), I worked on automated machine learning for neural network verification in the [ADA group](https://ada.liacs.nl/), supervised by Jan van Rijn and Holger Hoos.
 
 Additionally, I earned my joint BSc Data Science degree from Eindhoven University of Technology and Tilburg University in 2020, with a thesis project on open source data at the Centraal Bureau voor de Statistiek (CBS) ([link](https://research.tue.nl/nl/studentTheses/check-the-facts/)).
+
+
+Also, right now I am organizing the Dutch-Belgian Workshop on Recommender Systems, which will take place in April 2027! Check out the call for papers ([here]([https://research.tue.nl/nl/studentTheses/check-the-facts/](https://dbwrs.recommendersystems.nl/)))
